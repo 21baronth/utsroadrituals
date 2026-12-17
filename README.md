@@ -10,11 +10,28 @@ Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filede
 
 ## Installation
 
-1. Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Choose one download.
-2. **Installer** · Extract the whole ZIP, run Install.cmd and confirm the game folder. The installer backs up recognized older versions.
-3. **Manual** · Move earlier versions of this mod outside UnderTheSandREDUX/Content/Paks. Copy UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak there without renaming it.
+> **Compatibility warning** · With Kangaroo, patch the cat interactions. With all five, use Combined in place of both camper patches. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
-Remove any old Energized files before starting the game. Road Rituals reads the existing cake collection and adds no persistent save fields.
+Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
+
+- **Windows installer 1.1.0** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
+- **Changing mods** · After manually adding or removing a main PAK, run Repair.cmd from any current installer. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
+
+Remove old Energized PAKs. Road Rituals reads the existing cake collection.
+
+## Manual compatibility PAKs
+
+- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
+- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep SIERRA + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+
+## Combining all five mods
+
+Use UTTAF Beta 15.1, SIERRA 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+
+[SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+
+Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
 ## Preparing for a trip
 
@@ -139,23 +156,19 @@ The 50% food recovery total already includes Responsible Owner. The 50% reductio
 
 The handbook shows requirements, effects and durations. The game keeps running while you browse, so park before opening it on the road.
 
-## Combining all five mods
-
-Only for UTTAF Beta 15.1, SIERRA 1.1.1 with its UTTAF compatibility file, Road Rituals 0.9.2, Wagon 0.3.11 with the UTTAFBeta14or15 return file, and Kangaroo 0.5.1 together. After installing those five, place the [combined compatibility PAK](https://github.com/21baronth/uttaf/releases/download/v2.0.0-beta15.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) in Paks. It combines changes to the cat interactions and vehicle return logic. Remove the combined PAK before changing this set. Other combinations can conflict.
-
 ## Testing and rollback
 
-An isolated game session loaded and wrote a test save with this mod. The complete five-mod setup loaded and saved three test profiles across restarts. These checks do not cover every interaction, full road trips or all combinations.
+Installer 1.1.0 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The same eight mod and patch files completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
-- UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak  
-  73bf60c95aa7b17c64cbe159b33831fe272ca77b8efa6dbafd50762115a2bd24
-- utsroadrituals_v0.9.2_Installer.zip  
-  4e82d70cda66382ded53ddd8fc3cace3123e6879b684b07109983b3b4d32b320
+- `UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak` · `73bf60c95aa7b17c64cbe159b33831fe272ca77b8efa6dbafd50762115a2bd24`
+- `utsroadrituals_v0.9.2_Installer.zip` · `685ed3e15798fc7c5b1843a7db4ed3625f636a4bbc7a747ddd414ebaa576c688`
+- `UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak` · `65152b63389375fc24ca40dab5b434000a8f55279bb80e3acd0884e5688d9f1c`
+- `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
 ## Credits
 
-UNDER the SAND belongs to IndieMax. Mod design by Baron, with implementation and testing assistance from OpenAI Codex. Third-party model and texture rights remain with their owners.
+UNDER the SAND belongs to IndieMax. Mod design by Baron, with implementation and testing assistance from OpenAI Codex (GPT-6). Third-party model and texture rights remain with their owners.
