@@ -23,13 +23,13 @@ Remove old Energized PAKs. Road Rituals reads the existing cake collection.
 ## Manual compatibility PAKs
 
 - [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
-- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep SIERRA + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
 
 ## Combining all five mods
 
-Use UTTAF Beta 15.1, SIERRA 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+Use UTTAF Beta 15.1, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
 
-[SIERRA + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+[Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak)
 
 Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
