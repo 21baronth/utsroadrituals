@@ -10,11 +10,13 @@ Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filede
 
 ## Installation
 
+**In-game mod list** · Installer 1.1.1 includes the shared main menu PAK. If you already have the mods, close the game and run Repair.cmd from any current ZIP. For manual installs, copy one [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak) to `UnderTheSandREDUX/Content/Paks`. Keep the original filenames for version labels. Remove the menu PAK with the last mod.
+
 > **Compatibility warning** · With Kangaroo, patch the cat interactions. With all five, use Combined in place of both camper patches. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
 Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
 
-- **Windows installer 1.1.0** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Windows installer 1.1.1** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
 - **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
 - **Changing mods** · After manually adding or removing a main PAK, run Repair.cmd from any current installer. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
 
@@ -158,14 +160,14 @@ The handbook shows requirements, effects and durations. The game keeps running w
 
 ## Testing and rollback
 
-Installer 1.1.0 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The same eight mod and patch files completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
+Installer 1.1.1 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The menu was checked in-game with all five mods, partial installs and an empty setup. Before this menu update, the five mods and three compatibility patches completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
 - `UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak` · `73bf60c95aa7b17c64cbe159b33831fe272ca77b8efa6dbafd50762115a2bd24`
-- `utsroadrituals_v0.9.2_Installer.zip` · `685ed3e15798fc7c5b1843a7db4ed3625f636a4bbc7a747ddd414ebaa576c688`
+- `utsroadrituals_v0.9.2_Installer.zip` · `70eccaa803c3065cefb25990d773026887b32025738367ce02fd8b8562c3d901`
 - `UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak` · `65152b63389375fc24ca40dab5b434000a8f55279bb80e3acd0884e5688d9f1c`
 - `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
