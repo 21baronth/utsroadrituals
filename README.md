@@ -1,12 +1,20 @@
-# Road Rituals · v0.9.2
+# Road Rituals · v0.9.3
 
 Unofficial community mod by 21baronth for **UNDER the SAND · Update 36 · Steam Windows build 27473603**.
 
 Prepare for a trip to unlock 22 temporary buffs. Collect anniversary cakes for seven permanent perks. Press B to check your handbook.
 
-[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/utsroadrituals_v0.9.2_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
+[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_RoadRituals_Standalone_v0.9.3_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/utsroadrituals_v0.9.3_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
 
 Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and our [policy notice](MODDING_POLICY.md) before using or distributing mods. A purchased copy of the game is required.
+
+## Saving and loading in v0.9.3
+
+Save before quitting. In the garage, your save keeps every **READY** buff. On the road, it keeps active buffs and the number of tunnels left for each one, even before your first crossing. Loading costs no tunnels and leaves expired buffs expired.
+
+You can keep playing an older save. Your cake collection still counts. Earlier versions did not record temporary buffs, so you’ll need to earn those again and save with v0.9.3.
+
+Road Rituals stores this progress in optional fields in the game’s `SG_GameSave` Blueprint. Mods that replace that Blueprint may conflict. Saving with Road Rituals removed can discard its fields, so keep a backup before uninstalling.
 
 ## Installation
 
@@ -24,14 +32,14 @@ Remove old Energized PAKs. Road Rituals reads the existing cake collection.
 
 ## Manual compatibility PAKs
 
-- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
-- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
+- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
 
 ## Combining all five mods
 
-Use UTTAF Beta 15.1, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.2. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+Use UTTAF Beta 15.2, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.3. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
 
-[Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.2/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+[Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_BaronCombined_v36.1_35_P.pak)
 
 Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
@@ -144,7 +152,7 @@ The 50% food recovery total already includes Responsible Owner. The 50% reductio
 
 - Once a garage buff shows **READY**, it stays earned for that visit, even if a meter drops or you use up supplies.
 - Prepared buffs activate on departure. Crossing tunnels uses up their duration. Time spent exploring and loading a new biome do not shorten it.
-- Refreshing a buff restores its duration. Returning home, dying or quitting to the menu clears temporary effects.
+- Refreshing a buff restores its duration. Returning home or dying clears trip buffs. Loading a save restores the buffs you had when you saved.
 - Permanent perks stay with the save where you found the cakes. Duplicate cakes do not count.
 - Unlocking The Long Haul adds a crossing to prepared and active buffs immediately. It also extends future buffs. Expired buffs stay expired.
 
@@ -160,14 +168,14 @@ The handbook shows requirements, effects and durations. The game keeps running w
 
 ## Testing and rollback
 
-Installer 1.2.0 handles patch selection in all 120 installation orders. Repair was checked with all 32 selections. The five main mods are unchanged. The compiled warnings passed all 4,096 combinations of the five mods and seven patches. In-game checks covered missing, conflicting, duplicate and correctly installed patches. Before this menu update, the five mods and three compatibility patches completed an 18.06 km automated drive with a loaded camper, a tunnel crossing, return home and two reloads. Individual combinations have less gameplay coverage.
+Version 0.9.3 passed 157 checks in seven isolated game runs. The standalone tests covered all 22 prepared buffs and their durations across a restart. With all five mods installed, checks covered saving, restarting, tunnel crossings, expiration, returning home and switching between old and new saves.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
-- `UnderTheSand_RoadRituals_Standalone_v0.9.2_1_P.pak` · `73bf60c95aa7b17c64cbe159b33831fe272ca77b8efa6dbafd50762115a2bd24`
-- `utsroadrituals_v0.9.2_Installer.zip` · `4dbd60b38e7f5151b324093b1f459ca1e0dde590c78da3ed68fbfb95ce0125c5`
+- `UnderTheSand_RoadRituals_Standalone_v0.9.3_1_P.pak` · `c32aa025ee292a0bcad2078467c70044912f8ad2ac72676a4e33f56d840945be`
+- `utsroadrituals_v0.9.3_Installer.zip` · `3d6692cd524294e52c59ecf166080e84d75eb48e797cf1bb550cbab196e3aa8e`
 - `UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak` · `65152b63389375fc24ca40dab5b434000a8f55279bb80e3acd0884e5688d9f1c`
 - `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
