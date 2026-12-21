@@ -1,30 +1,37 @@
-# Road Rituals · v0.9.3
+# Road Rituals · v1.0.0
 
 Unofficial community mod by 21baronth for **UNDER the SAND · Update 36 · Steam Windows build 27473603**.
 
 Prepare for a trip to unlock 22 temporary buffs. Collect anniversary cakes for seven permanent perks. Press B to check your handbook.
 
-[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_RoadRituals_Standalone_v0.9.3_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/utsroadrituals_v0.9.3_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
+[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_RoadRituals_Standalone_v1.0.0_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/utsroadrituals_v1.0.0_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
 
 Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and our [policy notice](MODDING_POLICY.md) before using or distributing mods. A purchased copy of the game is required.
 
-## Saving and loading in v0.9.3
+## New in 1.0
+
+- Read the trip HUD by column. Each row shows the buff, its numerical effect and tunnels remaining. LAST marks buffs that end at the next crossing.
+- Check the summary for active, expiring and expired counts. Press Shift+B to hide or restore the tracker. The game remembers this preference across restarts.
+- Press B to see progress for each preparation task. NEXT points to an unmet requirement in the garage. Use the arrow keys to browse.
+- Keep your v0.9.3 save, including remaining crossings. All 22 temporary buffs and seven permanent cake perks retain their existing balance.
+
+## Saving and loading in v1.0.0
 
 Save before quitting. In the garage, your save keeps every **READY** buff. On the road, it keeps active buffs and the number of tunnels left for each one, even before your first crossing. Loading costs no tunnels and leaves expired buffs expired.
 
-You can keep playing an older save. Your cake collection still counts. Earlier versions did not record temporary buffs, so you’ll need to earn those again and save with v0.9.3.
+You can keep playing an older save. Your cake collection still counts. Versions before v0.9.3 did not record temporary buffs, so you’ll need to earn those again and save with v1.0.0.
 
 Road Rituals stores this progress in optional fields in the game’s `SG_GameSave` Blueprint. Mods that replace that Blueprint may conflict. Saving with Road Rituals removed can discard its fields, so keep a backup before uninstalling.
 
 ## Installation
 
-**In-game mod list and patch warnings** · Installer 1.2.0 includes the shared menu PAK and an offline repair app in `UnderTheSandREDUX/Content`. If a **PATCH WARNING** appears, choose **Exit & Fix Patches**. The app waits for the game to close, backs up conflicting patches and restores the required ones. Reopen the game after confirmation. With just the [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak), the button opens [Hub repair](https://21baronth.github.io/utsmods/?repair=1#web-install). Choose the game folder and review changes in desktop Chrome or Edge. Keep the original PAK names. Remove the menu PAK and BaronPatchRepair EXE with the last mod. The optional [Spawn Shortcuts PAK](https://21baronth.github.io/utsmods/addons/UnderTheSand_BaronSpawnShortcuts_41_P.pak) adds a guide to the pause menu. Place it in `UnderTheSandREDUX/Content/Paks`.
+**In-game mod list and patch warnings** · The installer includes the shared menu PAK and an offline repair app in `UnderTheSandREDUX/Content`. If a **PATCH WARNING** appears, choose **Exit & Fix Patches**. The app waits for the game to close, backs up conflicting patches and restores the required ones. Reopen the game after confirmation. With just the [menu PAK](https://21baronth.github.io/utsmods/downloads/UnderTheSand_BaronInstalledMods_40_P.pak), the button opens [Hub repair](https://21baronth.github.io/utsmods/?repair=1#web-install). Choose the game folder and review changes in desktop Chrome or Edge. Keep the original PAK names. Remove the menu PAK and BaronPatchRepair EXE with the last mod. The optional [Spawn Shortcuts PAK](https://21baronth.github.io/utsmods/addons/UnderTheSand_BaronSpawnShortcuts_41_P.pak) adds a guide to the pause menu. Place it in `UnderTheSandREDUX/Content/Paks`.
 
-> **Compatibility warning** · With Kangaroo, patch the cat interactions. With all five, use Combined in place of both camper patches. Missing or conflicting patches can affect pickups, returning home or cat interactions.
+> **Compatibility warning** · With Kangaroo, patch the cat interactions. With all five, use Combined in place of the cat and Wagon + Kangaroo patches. Keep the separate spare wheel patch. Missing or conflicting patches can affect pickups, returning home or cat interactions.
 
 Close the game and back up %LOCALAPPDATA%/UnderTheSandREDUX/Saved/SaveGames. Use one method.
 
-- **Windows installer 1.2.0** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
+- **Windows installer** · Extract each ZIP to its own folder outside the game and run Install.cmd. Install the mods you want in any order. Each installer adds required patches and backs up obsolete ones offline. Never copy the entire Patches folder.
 - **Manual PAK** · Move earlier versions out of UnderTheSandREDUX/Content/Paks. Copy the main PAK and only the matching files below into that folder. Keep their original filenames. [Select your mods to see every required patch](https://21baronth.github.io/utsmods/#patch-finder).
 - **Changing mods** · After changing mods by hand, choose Exit & Fix Patches if a warning appears. Repair.cmd is also available in each ZIP. This updates patches without installing the parent mod. Backups go to UnderTheSandREDUX/Content/ModHubBackups. Check the console for warnings before starting the game.
 
@@ -32,16 +39,16 @@ Remove old Energized PAKs. Road Rituals reads the existing cake collection.
 
 ## Manual compatibility PAKs
 
-- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
-- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF and Wagon return · UTTAF. Remove both separate Kangaroo patches.
+- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
+- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF, Wagon return · UTTAF and the Kangaroo spare wheel patch. Remove the standalone cat and Wagon + Kangaroo patches.
 
 ## Combining all five mods
 
-Use UTTAF Beta 15.2, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 0.9.3. Current installers handle the full set automatically. Manual installs require exactly three extra files alongside the five main PAKs.
+Use UTTAF Beta 17, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 1.0.0. Current installers handle the full set automatically. Manual installs require exactly four extra files alongside the five main PAKs.
 
-[Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v0.9.3/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+[Kangaroo spare wheel PAK](https://github.com/21baronth/uttaf/releases/download/v2.0.0-beta17/UnderTheSand_Kangaroo_UTTAF17_Spare_42_P.pak) · [Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_BaronCombined_v36.1_35_P.pak)
 
-Remove Stock, Sierra104 and both separate Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
+Remove Stock, Sierra104 and the standalone cat and Wagon + Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
 ## Preparing for a trip
 
@@ -160,6 +167,7 @@ The 50% food recovery total already includes Responsible Owner. The 50% reductio
 
 | Key | Action |
 |---|---|
+| Shift+B | Hide or show the tracker |
 | B | Open or close the handbook |
 | Left / Right or U / I | Switch categories |
 | Up / Down or J / K | Browse entries |
@@ -168,14 +176,14 @@ The handbook shows requirements, effects and durations. The game keeps running w
 
 ## Testing and rollback
 
-Version 0.9.3 passed 157 checks in seven isolated game runs. The standalone tests covered all 22 prepared buffs and their durations across a restart. With all five mods installed, checks covered saving, restarting, tunnel crossings, expiration, returning home and switching between old and new saves.
+Isolated tests covered garage preparation, crossing tunnels, returning home, reloading saves and displaying active and expired buffs.
 
 To roll back, close the game, move the new files out of Paks and restore the previous mods and matching save together. Avoid loading your only save without its required mods.
 
 ## SHA-256 checksums
 
-- `UnderTheSand_RoadRituals_Standalone_v0.9.3_1_P.pak` · `c32aa025ee292a0bcad2078467c70044912f8ad2ac72676a4e33f56d840945be`
-- `utsroadrituals_v0.9.3_Installer.zip` · `3d6692cd524294e52c59ecf166080e84d75eb48e797cf1bb550cbab196e3aa8e`
+- `UnderTheSand_RoadRituals_Standalone_v1.0.0_1_P.pak` · `bc927c78a454a83d51beb957c00ba316026637a86481a958260a11667e8a0a89`
+- `utsroadrituals_v1.0.0_Installer.zip` · `d404e66eb67a037e6e9fee54cfc481ad3b73c25296d918ac4fe0bd29decefef6`
 - `UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak` · `65152b63389375fc24ca40dab5b434000a8f55279bb80e3acd0884e5688d9f1c`
 - `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
