@@ -1,25 +1,25 @@
-# Road Rituals · v1.0.0
+# Road Rituals · v1.0.1
 
 Unofficial community mod by 21baronth for **UNDER the SAND · Update 36 · Steam Windows build 27473603**.
 
 Prepare for a trip to unlock 22 temporary buffs. Collect anniversary cakes for seven permanent perks. Press B to check your handbook.
 
-[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_RoadRituals_Standalone_v1.0.0_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/utsroadrituals_v1.0.0_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
+[**PAK**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.1/UnderTheSand_RoadRituals_Standalone_v1.0.1_1_P.pak) · [**Windows installer**](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.1/utsroadrituals_v1.0.1_Installer.zip) · [Mod Hub](https://21baronth.github.io/utsmods/) · [Screenshots and guide](https://21baronth.github.io/utsmods/road-rituals.html) · [Report a bug](https://21baronth.github.io/utsmods/report.html)
 
 Read [IndieMax’s Modding Policy](https://steamcommunity.com/sharedfiles/filedetails/?id=3857664895) and our [policy notice](MODDING_POLICY.md) before using or distributing mods. A purchased copy of the game is required.
 
-## New in 1.0
+## New in 1.0.1
 
-- Read the trip HUD by column. Each row shows the buff, its numerical effect and tunnels remaining. LAST marks buffs that end at the next crossing.
-- Check the summary for active, expiring and expired counts. Press Shift+B to hide or restore the tracker. The game remembers this preference across restarts.
-- Press B to see progress for each preparation task. NEXT points to an unmet requirement in the garage. Use the arrow keys to browse.
-- Keep your v0.9.3 save, including remaining crossings. All 22 temporary buffs and seven permanent cake perks retain their existing balance.
+- The compact trip HUD pairs each icon and stat with its individual bonus in mint green. A gold badge shows the number of tunnels left. A red **1** means the effect ends at the next crossing.
+- The summary shows how many buffs are active and how many are on their last tunnel. Once all have expired, only the expired count and handbook prompt remain.
+- Press **B** for full buff names, requirements and durations. Multiple bonuses for the same stat appear separately because they can expire at different times. Combined bonuses still respect the existing caps.
+- Press **Shift+B** to hide or restore the tracker. Your preference survives a restart. Your saves and the balance of all 22 buffs and seven cake perks are unchanged.
 
-## Saving and loading in v1.0.0
+## Saving and loading in v1.0.1
 
 Save before quitting. In the garage, your save keeps every **READY** buff. On the road, it keeps active buffs and the number of tunnels left for each one, even before your first crossing. Loading costs no tunnels and leaves expired buffs expired.
 
-You can keep playing an older save. Your cake collection still counts. Versions before v0.9.3 did not record temporary buffs, so you’ll need to earn those again and save with v1.0.0.
+You can keep playing an older save. Your cake collection still counts. Versions before v0.9.3 did not record temporary buffs, so you’ll need to earn those again and save with v1.0.1.
 
 Road Rituals stores this progress in optional fields in the game’s `SG_GameSave` Blueprint. Mods that replace that Blueprint may conflict. Saving with Road Rituals removed can discard its fields, so keep a backup before uninstalling.
 
@@ -39,14 +39,14 @@ Remove old Energized PAKs. Road Rituals reads the existing cake collection.
 
 ## Manual compatibility PAKs
 
-- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
-- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF, Wagon return · UTTAF and the Kangaroo spare wheel patch. Remove the standalone cat and Wagon + Kangaroo patches.
+- [Kangaroo + Road Rituals PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.1/UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak) · Preserves cat interactions and preparation buffs. Skip this file if using all five mods.
+- [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.1/UnderTheSand_BaronCombined_v36.1_35_P.pak) · Only for all five current mods. Keep Sierra + UTTAF, Wagon return · UTTAF and the Kangaroo spare wheel patch. Remove the standalone cat and Wagon + Kangaroo patches.
 
 ## Combining all five mods
 
-Use UTTAF Beta 17, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 1.0.0. Current installers handle the full set automatically. Manual installs require exactly four extra files alongside the five main PAKs.
+Use UTTAF Beta 17, Sierra 1.1.1, Wagon 0.3.11, Kangaroo 0.5.1 and Road Rituals 1.0.1. Current installers handle the full set automatically. Manual installs require exactly four extra files alongside the five main PAKs.
 
-[Kangaroo spare wheel PAK](https://github.com/21baronth/uttaf/releases/download/v2.0.0-beta17/UnderTheSand_Kangaroo_UTTAF17_Spare_42_P.pak) · [Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.0/UnderTheSand_BaronCombined_v36.1_35_P.pak)
+[Kangaroo spare wheel PAK](https://github.com/21baronth/uttaf/releases/download/v2.0.0-beta17/UnderTheSand_Kangaroo_UTTAF17_Spare_42_P.pak) · [Sierra + UTTAF PAK](https://github.com/21baronth/utssierra/releases/download/v1.1.1/UnderTheSand_Sierra_v1.1.1_UTTAFbeta15_34_P.pak) · [Wagon return · UTTAF PAK](https://github.com/21baronth/utswagon/releases/download/v0.3.11/UnderTheSand_Wagon_Return_UTTAFBeta14or15_27_P.pak) · [All five · Combined PAK](https://github.com/21baronth/utsroadrituals/releases/download/v1.0.1/UnderTheSand_BaronCombined_v36.1_35_P.pak)
 
 Remove Stock, Sierra104 and the standalone cat and Wagon + Kangaroo patches when using the full set. Other versions or mods that override these files may conflict.
 
@@ -56,7 +56,7 @@ Pet, feed and water your cat to earn survival bonuses. Eat, drink and sleep befo
 
 Once a buff shows **READY**, it stays ready for that garage visit. For example, if you earn Hearty Breakfast and get hungry again while working on your car, you still leave with the bonus.
 
-Buffs last for a set number of **tunnel crossings**. Take as long as you like to explore. The garage tracker counts prepared buffs, the departure summary shows how many activated, and the road HUD shows each active buff followed by its remaining crossings.
+Buffs last for a set number of **tunnel crossings**. Take as long as you like to explore. The garage tracker counts prepared buffs, the departure summary shows how many activated, and the compact road HUD shows the stat, individual effect and remaining crossings.
 
 ## Temporary buffs
 
@@ -182,8 +182,8 @@ To roll back, close the game, move the new files out of Paks and restore the pre
 
 ## SHA-256 checksums
 
-- `UnderTheSand_RoadRituals_Standalone_v1.0.0_1_P.pak` · `bc927c78a454a83d51beb957c00ba316026637a86481a958260a11667e8a0a89`
-- `utsroadrituals_v1.0.0_Installer.zip` · `d404e66eb67a037e6e9fee54cfc481ad3b73c25296d918ac4fe0bd29decefef6`
+- `UnderTheSand_RoadRituals_Standalone_v1.0.1_1_P.pak` · `242a087193794e8b73d355487bca7ba34e60dd0315cce4bb2a28d655f7c82e6e`
+- `utsroadrituals_v1.0.1_Installer.zip` · `d8882e3dec620a6e0c273efa95f233d96509b998f2301d5a50b97a580f2244e4`
 - `UnderTheSand_RoadRituals_Kangaroo_v36.1_36_P.pak` · `65152b63389375fc24ca40dab5b434000a8f55279bb80e3acd0884e5688d9f1c`
 - `UnderTheSand_BaronCombined_v36.1_35_P.pak` · `54f835fab410074c3ef94a1732c20602977e775be56d788b42dd425c7da35ee8`
 
